@@ -1,0 +1,107 @@
+/* shared section  */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F5F5F5;
+}
+.blogTitle h1, #services-section h1, #contact-me{
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 100px;
+}
+.blogTitle p::after , #services-section h6::after, .form h1::after,.links h1::after{
+    content: "";
+    display: block;
+    background-color:#0764c9; 
+    width: 40px;
+    height: 3px; 
+    margin: 8px auto 0;
+}
+.left-footer, .right-footer{
+    display: flex;
+    align-items: center;
+}
+/* end of shared section*/
+
+/* style of navbar*/
+.logo{
+    letter-spacing: 3PX;
+    color: gray;
+    font-weight: bold;
+    font-size: 20px;
+}
+.nav{
+    background-color: black;
+    width: 100%;
+}
+/* end of style navbar*/
+
+/* stlye of blog section*/
+.cards-section{
+    display: flex;
+    justify-content: center;
+}
+.centerdCards{
+    display: flex;
+    justify-content: center;
+    margin-left: 10px;
+    box-shadow:0 4px 6px rgba(0, 0, 0, 0.1) ;
+}
+.card-body h5 {
+    text-align: left;
+} 
+.card-body p{
+    text-align: left;
+}
+.card-footer{
+    justify-content: space-between;
+}
+
+.left-footer img{
+    width:40px;
+    height: 40px;
+    border-radius: 40px;
+    padding: 5px;
+}
+.right-footer img {
+    width: 20px;
+    height: 20px;
+    padding: 2px;
+}
+/*end of stlye blog section*/
+
+/* stlye of services section*/
+#services-section .container{
+    margin-top: 20px;
+}
+#services-section .card{
+    padding: 20px;
+    box-shadow:0 4px 6px rgba(0, 0, 0, 0.1) ;
+}
+/* end of stlye services section*/
+
+/* stlye of contact section*/
+ #contact-me{
+            display: flex;
+            flex-direction: row;
+            background-color: #007bff;
+        }
+ #contact-me a{
+    margin-top: 20px;
+    margin-left: 90px;
+ }
+.links{
+    margin-left: 100px;
+}
+.links .d-flex{
+    align-content: center;
+    height: 30px;
+}
+.links .d-flex p{
+    margin-left: 10px;
+}
+/* end of stlye contact section*/
+
